@@ -25,7 +25,7 @@ const PROPS = [
   {
     key: "jahi_2",
     name: "Jahi II",
-    units: ["101", "102", "201", "202"]
+    units: ["101", "102", "201", "202", "203", "303"]
   },
   {
     key: "mabushi",

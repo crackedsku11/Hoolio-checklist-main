@@ -1,4 +1,4 @@
-const CACHE_NAME = 'room-checklist-v6';
+const CACHE_NAME = 'room-checklist-v7';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
